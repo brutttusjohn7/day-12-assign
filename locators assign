@@ -1,0 +1,16 @@
+CSS Selector for Buttons:  
+    div  button
+    div [type="submit"]
+
+CSS Selector for Textfield:
+   input[placeholder="City"]
+   div > input
+
+XPath for Buttons: 
+   //button[text()='Buttton3'] 
+   //input[@value='Buttton2']
+   //input[@value='Buttton2']
+
+XPath for Textfield:
+   //input[@name="lname"]
+   //label[text() ="Click below to confirm"]
